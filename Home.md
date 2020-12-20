@@ -32,5 +32,6 @@ Scenarios summary in Table(from 0 to 23):
 | 21  | 259  |579  |
 | 22 | 157 |278|
 | 23  | 232  |548 |
+![game](https://github.com/omerRabin/Ex2/blob/master/pics%20for%20ex2/game.png)
 
 
