@@ -1,4 +1,4 @@
-![check](https://github.com/omerRabin/Ex2/blob/master/graph.png)### ** Welcome to the Ex2 wiki!**
+ Welcome to the Ex2 wiki!
 A little about the runtimes of the various functions in the project:
 methods of DWGraph_DS Class: getNode-O(1) getEdge-O(1) addNode-O(1) connect-O(1) getV-O(1) getE(key)-O(1) removeNode-O(n). We loop all neighbors of the removal node to update the remove=O(n) removeEdge-O(1). getMC-O(1) edgeSize-O(1) nodeSize-O(1) 
 methods of DWGraph_Algo Class: init-O(1) getGraph-O(1) copy-O(n). This method call to method that contain loop on all nodes in graph to copy deeply. isConnected-O(n^2)-we loop all nodes and in the worst case run about node that has n-1 neighbors. shortestPathDist-like the runtime of shortestPath method, couse we call to it shortestPath-O(n^2) similar to isConnected. save-O(n) load-O(n), because we should loop on all edges and nodes in order to restore the graph.
