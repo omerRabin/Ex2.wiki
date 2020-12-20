@@ -8,11 +8,27 @@ After the initial stage of the game, we have to make sure that each agent goes t
 Scenarios summary in Table(from 0 to 23):
 | senario number| grade         | moves   |
 | ------------- | ------------- |-------- |
-| 0  | Content Cell  |----- ---|
-| 1  | Content Cell  |-------  |
-| 0  | Content Cell  |----- ---|
-| 1  | Content Cell  |-------  |
-| 0  | Content Cell  |----- ---|
-| 1  | Content Cell  |-------  |
-| 0  | Content Cell  |----- ---|
-| 1  | Content Cell  |-------  |
+| 0  | 115  |278|
+| 1  | 456  |643  |
+| 2  | 236 |297|
+| 3  | 760  |667 |
+| 4  | 210  |290|
+| 5  | 484 |630  |
+| 6  | 79  |271|
+| 7  | 315  |620  |
+| 8  | 73  |270|
+| 9  | 383  |624 |
+| 10  | 159  |282|
+| 11  | 1240  |689  |
+| 12  | 52 |278|
+| 13  | 218  |573  |
+| 14  | 119 |288|
+| 15  | 269  |596  |
+| 16  | 193  |287|
+| 17  | 840 |696  |
+| 18  | 40  |272|
+| 19  | 256  |686 |
+| 20  | 157  |279|
+| 21  | 259  |685  |
+| 22 | 157 |278|
+| 23  | 232  |634 |
